@@ -1,0 +1,8 @@
+node_modules/
+**/node_modules/
+**/dist/
+**/*.tsbuildinfo
+data/studio.config.json
+data/models/
+*.log
+.DS_Store

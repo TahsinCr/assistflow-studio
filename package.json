@@ -1,0 +1,14 @@
+{
+  "name": "assistflow-studio",
+  "version": "0.1.0",
+  "description": "AssistFlowStudio — Voice, Agent, MCP, and Benchmark Engineering Studio for the AssistFlow ecosystem",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm --prefix web ci && npm --prefix server ci",
+    "build": "npm --prefix web run build && npm --prefix server run build",
+    "dev": "./studio.sh",
+    "start": "node server/dist/index.js",
+    "test": "node --test server/test/duplex-lifecycle.test.mjs"
+  }
+}
