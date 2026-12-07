@@ -1,0 +1,24 @@
+NOTICE
+
+AssistFlowStudio (assistflow-studio)
+Copyright (C) 2026 AssistFlow Contributors
+Licensed under the GNU General Public License version 3 only (GPL-3.0-only).
+
+Origin & Lineage:
+AssistFlowStudio was originally extracted from AssistVoxFlow
+(https://github.com/TahsinCr/assistvoxflow) — specifically `tools/workbench`
+and `benchmarks/` — into a standalone engineering, testing, and benchmarking
+studio for the AssistFlow ecosystem.
+
+Third-Party Open-Source Dependencies (resolved via npm at install time):
+- React / React DOM (MIT)
+- Vite & @vitejs/plugin-react (MIT)
+- Express (MIT)
+- ws (MIT)
+- multer (MIT)
+- Lucide React (ISC)
+- TypeScript (Apache-2.0)
+
+Benchmark Suite Runtime Dependencies (Python):
+- NumPy (BSD-3-Clause)
+- assistvoxflow (GPL-3.0-only)
