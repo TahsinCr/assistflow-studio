@@ -1029,17 +1029,21 @@ app.post('/api/benchmark/run', limitRequests(10), (req: Request, res: Response) 
     res.write(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`);
   };
 
-  const venvPy = path.join(ROOT, '.venv', 'bin', 'python');
-  const pythonBin = fs.existsSync(venvPy) ? venvPy : 'python3';
+  const studioVenvPy = path.join(studioPaths.studioRoot, '.venv', 'bin', 'python');
+  const voxflowVenvPy = path.join(ROOT, '.venv', 'bin', 'python');
+  const pythonBin = fs.existsSync(studioVenvPy) ? studioVenvPy : fs.existsSync(voxflowVenvPy) ? voxflowVenvPy : 'python3';
   const env = { ...process.env };
   delete env.VK_LOADER_DRIVERS_DISABLE;
   const sharedLib = path.join(ROOT, 'build', 'libassistvoxflow.so');
   if (fs.existsSync(sharedLib)) env.ASSISTVOXFLOW_LIB = sharedLib;
+  env.ASSISTVOXFLOW_ROOT = ROOT;
+  env.ASSISTFLOW_MODELS_DIR = MODELS_DIR;
+  env.ASSISTFLOW_REPORTS_DIR = REPORTS_DIR;
   env.PYTHONUNBUFFERED = '1';
 
   sendSse('log', { line: `$ ${path.basename(pythonBin)} ${args.map((a) => path.basename(a) === 'run_benchmark.py' ? 'benchmarks/run_benchmark.py' : a).join(' ')}` });
 
-  const child = spawn(pythonBin, args, { cwd: ROOT, env });
+  const child = spawn(pythonBin, args, { cwd: studioPaths.studioRoot, env });
   benchmarkRunning = true;
 
   const pushChunk = (buf: Buffer) => {
