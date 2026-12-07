@@ -23,7 +23,7 @@ thread.on('message', (msg: any) => {
 });
 
 thread.on('error', (err) => {
-  console.error('[workbench-worker-thread] error:', err);
+  console.error('[studio-worker-thread] error:', err);
   process.exit(1);
 });
 

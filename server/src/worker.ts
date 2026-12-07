@@ -228,7 +228,7 @@ async function speakBrowser(owner: NonNullable<typeof activeDuplex>, payload: Re
   if (!owner.ttsWorker) {
     unloadKind('tts');
     const worker = new Worker(new URL('./worker.js', import.meta.url), { workerData: { root: ROOT, duplexTts: true } });
-    worker.on('error', (error) => console.error('[workbench-browser-tts]', error));
+    worker.on('error', (error) => console.error('[studio-browser-tts]', error));
     worker.once('exit', () => {
       if (owner.ttsWorker === worker) owner.ttsWorker = undefined;
     });

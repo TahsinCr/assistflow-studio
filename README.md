@@ -6,6 +6,7 @@ Unified local engineering, testing, and benchmarking studio for the AssistFlow e
 
 - `server/` — TypeScript + Node.js HTTP/WebSocket runtime host and worker bridge
 - `web/` — React + Vite engineering studio UI
+- `benchmarks/` — Configurable hardware/model benchmark suite (`run_benchmark.py`), reports, and audio fixtures
 - `studio.sh` — Local launcher for Linux/macOS (auto-detects a sibling `../local-voice-runtime` checkout or installed `assistvoxflow`)
 
 ## Quick Start

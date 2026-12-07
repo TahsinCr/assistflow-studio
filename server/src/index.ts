@@ -158,7 +158,7 @@ function ensureWorker(): ChildProcess {
   worker = child;
   child.on('message', handleWorkerMessage);
   child.on('error', (err: Error) => {
-    console.error('[workbench-worker] error:', err);
+    console.error('[studio-worker] error:', err);
     rejectPendingForWorker(child, err);
     if (worker === child) worker = null;
   });
@@ -425,7 +425,7 @@ async function downloadFile(url: string, destPath: string, filename: string, sha
       try {
         await fs.promises.rm(tempDir, { recursive: true, force: true });
       } catch (err) {
-        console.warn('[workbench] Failed to clean download directory:', err);
+        console.warn('[studio] Failed to clean download directory:', err);
       }
     }
   }
