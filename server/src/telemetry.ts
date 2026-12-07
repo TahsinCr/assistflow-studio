@@ -187,7 +187,7 @@ export async function getSystemStats(workerPid: number | null = null) {
   return {
     process: {
       pid: process.pid,
-      worker_pid: workerStat ? workerPid : null,
+      worker_pid: workerPid && workerPid > 0 ? workerPid : null,
       rss_mb: Math.round((serverRssMb + workerRssMb) * 10) / 10,
       server_rss_mb: serverRssMb,
       worker_rss_mb: workerRssMb,

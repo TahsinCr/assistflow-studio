@@ -1,13 +1,27 @@
 {
   "name": "assistflow-studio",
   "version": "0.1.0",
-  "description": "AssistFlowStudio — Voice, Agent, MCP, and Benchmark Engineering Studio for the AssistFlow ecosystem",
+  "description": "AssistFlowStudio — Cross-platform engineering, testing, and benchmarking studio for the AssistFlow ecosystem",
   "private": true,
   "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "AssistFlow Contributors",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TahsinCr/assistflow-studio.git"
+  },
+  "homepage": "https://github.com/TahsinCr/assistflow-studio",
+  "bugs": {
+    "url": "https://github.com/TahsinCr/assistflow-studio/issues"
+  },
   "scripts": {
     "install:all": "npm --prefix web ci && npm --prefix server ci",
     "build": "npm --prefix web run build && npm --prefix server run build",
-    "dev": "./studio.sh",
+    "dev": "node scripts/studio.mjs",
+    "studio": "node scripts/studio.mjs",
     "start": "node server/dist/index.js",
     "test": "node --test server/test/duplex-lifecycle.test.mjs"
   }

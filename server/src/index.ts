@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 
-import { resolveStudioPaths } from './runtimePaths.js';
+import { resolvePythonBin, resolveSharedLibPath, resolveStudioPaths } from './runtimePaths.js';
 import { getSystemStats } from './telemetry.js';
 import { encodeWavInt16, float32ToPcm16Bytes, pcm16BytesToFloat32, withTempAudioFile } from './wav.js';
 
@@ -1029,13 +1029,11 @@ app.post('/api/benchmark/run', limitRequests(10), (req: Request, res: Response) 
     res.write(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`);
   };
 
-  const studioVenvPy = path.join(studioPaths.studioRoot, '.venv', 'bin', 'python');
-  const voxflowVenvPy = path.join(ROOT, '.venv', 'bin', 'python');
-  const pythonBin = fs.existsSync(studioVenvPy) ? studioVenvPy : fs.existsSync(voxflowVenvPy) ? voxflowVenvPy : 'python3';
+  const pythonBin = resolvePythonBin(studioPaths.studioRoot, ROOT);
   const env = { ...process.env };
   delete env.VK_LOADER_DRIVERS_DISABLE;
-  const sharedLib = path.join(ROOT, 'build', 'libassistvoxflow.so');
-  if (fs.existsSync(sharedLib)) env.ASSISTVOXFLOW_LIB = sharedLib;
+  const sharedLib = resolveSharedLibPath(ROOT);
+  if (sharedLib) env.ASSISTVOXFLOW_LIB = sharedLib;
   env.ASSISTVOXFLOW_ROOT = ROOT;
   env.ASSISTFLOW_MODELS_DIR = MODELS_DIR;
   env.ASSISTFLOW_REPORTS_DIR = REPORTS_DIR;

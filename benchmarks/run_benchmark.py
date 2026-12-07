@@ -28,7 +28,7 @@ def _resolve_voxflow_root() -> Path:
         val = os.environ.get(env_var)
         if val and Path(val).exists():
             return Path(val).resolve()
-    for candidate in (STUDIO_ROOT.parent / "local-voice-runtime", STUDIO_ROOT):
+    for candidate in (STUDIO_ROOT.parent / "assistvoxflow", STUDIO_ROOT.parent / "local-voice-runtime", STUDIO_ROOT):
         if (candidate / "bindings" / "python" / "src" / "__init__.py").exists():
             return candidate.resolve()
     return STUDIO_ROOT

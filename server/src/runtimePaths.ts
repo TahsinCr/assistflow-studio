@@ -17,6 +17,7 @@ export function resolveVoxflowRoot(explicitRoot?: string): string {
     process.env.ASSISTVOXFLOW_ROOT,
     process.env.AVF_VOXFLOW_ROOT,
     process.env.AVF_WORKBENCH_ROOT,
+    path.resolve(STUDIO_ROOT, '../assistvoxflow'),
     path.resolve(STUDIO_ROOT, '../local-voice-runtime'),
   ].filter((v): v is string => Boolean(v && v.trim()));
 
@@ -39,6 +40,8 @@ export function resolveVoxflowRoot(explicitRoot?: string): string {
 export async function loadAssistVoxFlow(voxflowRoot: string): Promise<any> {
   if (!process.env.ASSISTVOXFLOW_NODE_ADDON) {
     const addonCandidates = [
+      path.join(voxflowRoot, 'build', 'bindings', 'node', 'Release', 'assistvoxflow_node.node'),
+      path.join(voxflowRoot, 'build', 'Release', 'assistvoxflow_node.node'),
       path.join(voxflowRoot, 'build', 'bindings', 'node', 'assistvoxflow_node.node'),
       path.join(voxflowRoot, 'build', 'assistvoxflow_node.node'),
       path.join(STUDIO_ROOT, 'native', 'assistvoxflow_node.node'),
@@ -56,6 +59,33 @@ export async function loadAssistVoxFlow(voxflowRoot: string): Promise<any> {
     return import(pathToFileURL(localEntry).href);
   }
   return import('assistvoxflow');
+}
+
+export function resolveSharedLibPath(voxflowRoot: string): string | null {
+  const filename =
+    process.platform === 'win32'
+      ? 'assistvoxflow.dll'
+      : process.platform === 'darwin'
+        ? 'libassistvoxflow.dylib'
+        : 'libassistvoxflow.so';
+  const candidates = [
+    path.join(voxflowRoot, 'build', filename),
+    path.join(voxflowRoot, 'build', 'Release', filename),
+    path.join(voxflowRoot, 'build', 'Debug', filename),
+  ];
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
+
+export function resolvePythonBin(studioRoot: string, voxflowRoot: string): string {
+  const rel = process.platform === 'win32' ? ['Scripts', 'python.exe'] : ['bin', 'python'];
+  const studioVenv = path.join(studioRoot, '.venv', ...rel);
+  if (fs.existsSync(studioVenv)) return studioVenv;
+  const voxflowVenv = path.join(voxflowRoot, '.venv', ...rel);
+  if (fs.existsSync(voxflowVenv)) return voxflowVenv;
+  return process.platform === 'win32' ? 'python' : 'python3';
 }
 
 export function resolveStudioPaths(explicitVoxflowRoot?: string) {
