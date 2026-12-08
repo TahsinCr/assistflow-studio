@@ -58,7 +58,8 @@ export async function loadAssistVoxFlow(voxflowRoot: string): Promise<any> {
   if (fs.existsSync(localEntry)) {
     return import(pathToFileURL(localEntry).href);
   }
-  return import('assistvoxflow');
+  const pkgName: string = 'assistvoxflow';
+  return import(pkgName);
 }
 
 export function resolveSharedLibPath(voxflowRoot: string): string | null {
