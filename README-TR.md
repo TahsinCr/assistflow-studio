@@ -111,7 +111,7 @@ Studio varsayılan olarak üst dizindeki yerel [**AssistVoxFlow**](https://githu
 | `ASSISTVOXFLOW_ROOT` | Yerel [**AssistVoxFlow**](https://github.com/TahsinCr/assistvoxflow) deposunun yolu | Üst dizinden otomatik algılanır |
 | `ASSISTVOXFLOW_NODE_ADDON` | `assistvoxflow_node.node` dosyasının yolu | `$ASSISTVOXFLOW_ROOT/build` içinden otomatik algılanır |
 | `ASSISTVOXFLOW_LIB` | Yerel paylaşımlı kütüphane yolu (`.so` / `.dylib` / `.dll`) | `$ASSISTVOXFLOW_ROOT/build` içinden otomatik algılanır |
-| `ASSISTFLOW_MODELS_DIR` | İndirilmiş GGUF/GGML ses modellerinin klasörü | `$ASSISTVOXFLOW_ROOT/data/models` |
+| `ASSISTFLOW_MODELS_DIR` | İndirilmiş GGUF/GGML ses modellerinin klasörü | `./data/models` |
 | `ASSISTFLOW_REPORTS_DIR` | Benchmark raporlarının kaydedileceği klasör | `./benchmarks/reports` |
 | `ASSISTFLOW_BENCH_AUDIO_DIR` | Benchmark referans ses dosyalarının klasörü | `./benchmarks/data` |
 | `ASSISTFLOW_STUDIO_CONFIG` | Kaydedilen Studio ayarları JSON dosyası | `./data/studio.config.json` |

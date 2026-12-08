@@ -47,7 +47,7 @@ if (_PKG_SRC / "__init__.py").exists():
 else:
     import assistvoxflow as avf
 
-MODELS_DIR = Path(os.environ.get("ASSISTFLOW_MODELS_DIR") or (ROOT / "data" / "models"))
+MODELS_DIR = Path(os.environ.get("ASSISTFLOW_MODELS_DIR") or (STUDIO_ROOT / "data" / "models"))
 AUDIO_DIR = Path(os.environ.get("ASSISTFLOW_BENCH_AUDIO_DIR") or (STUDIO_ROOT / "benchmarks" / "data"))
 REPORTS_DIR = Path(os.environ.get("ASSISTFLOW_REPORTS_DIR") or (STUDIO_ROOT / "benchmarks" / "reports"))
 

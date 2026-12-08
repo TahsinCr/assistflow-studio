@@ -97,7 +97,7 @@ export function resolveStudioPaths(explicitVoxflowRoot?: string) {
     webDistDir: path.join(STUDIO_ROOT, 'web', 'dist'),
     configPath: path.resolve(process.env.ASSISTFLOW_STUDIO_CONFIG || path.join(STUDIO_ROOT, 'data', 'studio.config.json')),
     legacyConfigPath: path.join(voxflowRoot, 'data', 'workbench.config.json'),
-    modelsDir: path.resolve(process.env.ASSISTFLOW_MODELS_DIR || path.join(voxflowRoot, 'data', 'models')),
+    modelsDir: path.resolve(process.env.ASSISTFLOW_MODELS_DIR || path.join(STUDIO_ROOT, 'data', 'models')),
     reportsDir: path.resolve(process.env.ASSISTFLOW_REPORTS_DIR || path.join(STUDIO_ROOT, 'benchmarks', 'reports')),
     benchScript: path.resolve(process.env.ASSISTFLOW_BENCH_SCRIPT || path.join(STUDIO_ROOT, 'benchmarks', 'run_benchmark.py')),
     catalogPath: path.resolve(process.env.ASSISTFLOW_CATALOG_PATH || path.join(voxflowRoot, 'manifests', 'models.catalog.json')),

@@ -111,7 +111,7 @@ Studio auto-detects a local [**AssistVoxFlow**](https://github.com/TahsinCr/assi
 | `ASSISTVOXFLOW_ROOT` | Path to a local [**AssistVoxFlow**](https://github.com/TahsinCr/assistvoxflow) checkout | Auto-detected from parent directory |
 | `ASSISTVOXFLOW_NODE_ADDON` | Explicit path to `assistvoxflow_node.node` | Auto-detected under `$ASSISTVOXFLOW_ROOT/build` |
 | `ASSISTVOXFLOW_LIB` | Explicit path to native shared library (`.so` / `.dylib` / `.dll`) | Auto-detected under `$ASSISTVOXFLOW_ROOT/build` |
-| `ASSISTFLOW_MODELS_DIR` | Directory containing downloaded GGUF/GGML voice models | `$ASSISTVOXFLOW_ROOT/data/models` |
+| `ASSISTFLOW_MODELS_DIR` | Directory containing downloaded GGUF/GGML voice models | `./data/models` |
 | `ASSISTFLOW_REPORTS_DIR` | Directory for saving and loading benchmark reports | `./benchmarks/reports` |
 | `ASSISTFLOW_BENCH_AUDIO_DIR` | Directory for benchmark reference audio clips | `./benchmarks/data` |
 | `ASSISTFLOW_STUDIO_CONFIG` | Path to persisted Studio settings JSON | `./data/studio.config.json` |
