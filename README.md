@@ -1,6 +1,5 @@
 [![CI][ci-shield]][ci-url]
-[![Node.js 20.19+ | 22.12+][node-shield]][node-url]
-[![Platforms][platform-shield]][repository]
+[![Node.js 20+][node-shield]][node-url]
 [![GPL-3.0-only][license-shield]][license]
 [![Sponsor][sponsor-shield]][sponsor-url]
 
@@ -165,9 +164,8 @@ Licensed under the **GNU General Public License v3.0 only (`GPL-3.0-only`)** —
 
 [ci-shield]: https://img.shields.io/github/actions/workflow/status/TahsinCr/assistflow-studio/ci.yml?branch=main&event=push&label=CI&style=for-the-badge&logo=github&logoColor=white
 [ci-url]: https://github.com/TahsinCr/assistflow-studio/actions/workflows/ci.yml
-[node-shield]: https://img.shields.io/badge/Node.js-20.19%2B%20%7C%2022.12%2B-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white
+[node-shield]: https://img.shields.io/badge/Node.js-20%2B-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white
 [node-url]: https://nodejs.org/
-[platform-shield]: https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-555555.svg?style=for-the-badge
 [license-shield]: https://img.shields.io/badge/license-GPL--3.0--only-blue.svg?style=for-the-badge
 [sponsor-shield]: https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white
 [sponsor-url]: https://github.com/sponsors/TahsinCr
