@@ -44,9 +44,10 @@ Ortak Node.js başlatıcısı ([`scripts/studio.mjs`](scripts/studio.mjs)) ve pl
 
 | Bileşen | Görevi | Durum |
 | --- | --- | --- |
-| [**AssistFlowStudio**][repository] | Yerel Web arayüzü, HTTP/WS worker köprüsü, duplex ses laboratuvarı ve benchmark paketi (`assistflow-studio`) | Aktif (bu depo) |
+| [**AssistFlowStudio**][repository] | Yerel Web arayüzü, HTTP/WS worker köprüsü, ses/ajan test laboratuvarı ve benchmark paketi (`assistflow-studio`) | Aktif (bu depo) |
 | [**AssistVoxFlow**][assistvoxflow] | Çekirdek C99/C++17 yerel ses çalışma zamanı (STT, TTS, VAD, AEC3, GTCRN), Python ve Node.js SDK'ları | Aktif |
-| **AssistCore** | Ajan iş akışları, yerel LLM çıkarımı ve RAG için planlanan çoklu motor çekirdeği | Planlanan |
+| **AssistAgentFlow** | Yerel öncelikli yapay zeka ajan çalışma zamanı (araç çağırma, MCP entegrasyonu, RAG/bellek ve çok adımlı orkestrasyon) | Planlanan |
+| **AssistCore** | Yerel LLM, ses ve ajan iş yüklerini besleyen ortak çoklu motor çekirdeği | Planlanan |
 
 ---
 
@@ -162,12 +163,12 @@ npm test
 
 [AssistVoxFlow][assistvoxflow] ve **AssistFlow** ekosistemi ile uyumlu şekilde **GNU General Public License v3.0 only (`GPL-3.0-only`)** altında lisanslanmıştır. Tüm koşullar ve üçüncü taraf bildirimleri için [`LICENSE`](LICENSE), [`COPYRIGHT`](COPYRIGHT) ve [`NOTICE`](NOTICE) dosyalarına bakın.
 
-[ci-shield]: https://github.com/TahsinCr/assistflow-studio/actions/workflows/ci.yml/badge.svg
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/TahsinCr/assistflow-studio/ci.yml?branch=main&event=push&label=CI&style=for-the-badge&logo=github&logoColor=white
 [ci-url]: https://github.com/TahsinCr/assistflow-studio/actions/workflows/ci.yml
-[node-shield]: https://img.shields.io/badge/node-20.19%2B%20%7C%2022.12%2B-339933
+[node-shield]: https://img.shields.io/badge/Node.js-20.19%2B%20%7C%2022.12%2B-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white
 [node-url]: https://nodejs.org/
-[platform-shield]: https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows-blue
-[license-shield]: https://img.shields.io/badge/license-GPL--3.0--only-blue.svg
+[platform-shield]: https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-555555.svg?style=for-the-badge
+[license-shield]: https://img.shields.io/badge/license-GPL--3.0--only-blue.svg?style=for-the-badge
 [sponsor-shield]: https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white
 [sponsor-url]: https://github.com/sponsors/TahsinCr
 [repository]: https://github.com/TahsinCr/assistflow-studio

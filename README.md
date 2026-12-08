@@ -44,9 +44,10 @@ Structured as an independent workspace under the **AssistFlow** umbrella so upco
 
 | Component | Role | Status |
 | --- | --- | --- |
-| [**AssistFlowStudio**][repository] | Local Web UI, HTTP/WS worker bridge, duplex lab & hardware benchmark suite (`assistflow-studio`) | Active (this repo) |
+| [**AssistFlowStudio**][repository] | Local Web UI, HTTP/WS worker bridge, duplex voice/agent lab & hardware benchmark suite (`assistflow-studio`) | Active (this repo) |
 | [**AssistVoxFlow**][assistvoxflow] | Core C99/C++17 local voice runtime (STT, TTS, VAD, AEC3, GTCRN) with Python & Node.js SDKs | Active |
-| **AssistCore** | Upcoming multi-engine runtime core for agent workflows, local LLM inference, and RAG | Planned |
+| **AssistAgentFlow** | Local-first AI agent runtime for tool calling, MCP integration, RAG/memory, and multi-step orchestration | Planned |
+| **AssistCore** | Shared low-level multi-engine runtime core powering local LLM, voice, and agent workloads | Planned |
 
 ---
 
@@ -162,12 +163,12 @@ npm test
 
 Licensed under the **GNU General Public License v3.0 only (`GPL-3.0-only`)** — matching [AssistVoxFlow][assistvoxflow] and the **AssistFlow** ecosystem. See [`LICENSE`](LICENSE), [`COPYRIGHT`](COPYRIGHT), and [`NOTICE`](NOTICE) for complete terms and attributions.
 
-[ci-shield]: https://github.com/TahsinCr/assistflow-studio/actions/workflows/ci.yml/badge.svg
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/TahsinCr/assistflow-studio/ci.yml?branch=main&event=push&label=CI&style=for-the-badge&logo=github&logoColor=white
 [ci-url]: https://github.com/TahsinCr/assistflow-studio/actions/workflows/ci.yml
-[node-shield]: https://img.shields.io/badge/node-20.19%2B%20%7C%2022.12%2B-339933
+[node-shield]: https://img.shields.io/badge/Node.js-20.19%2B%20%7C%2022.12%2B-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white
 [node-url]: https://nodejs.org/
-[platform-shield]: https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows-blue
-[license-shield]: https://img.shields.io/badge/license-GPL--3.0--only-blue.svg
+[platform-shield]: https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-555555.svg?style=for-the-badge
+[license-shield]: https://img.shields.io/badge/license-GPL--3.0--only-blue.svg?style=for-the-badge
 [sponsor-shield]: https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white
 [sponsor-url]: https://github.com/sponsors/TahsinCr
 [repository]: https://github.com/TahsinCr/assistflow-studio
