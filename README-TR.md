@@ -44,6 +44,7 @@ Ortak Node.js başlatıcısı ([`scripts/studio.mjs`](scripts/studio.mjs)) ve pl
 | Bileşen | Görevi | Durum |
 | --- | --- | --- |
 | [**AssistFlowStudio**][repository] | Yerel Web arayüzü, HTTP/WS worker köprüsü, ses/ajan test laboratuvarı ve benchmark paketi (`assistflow-studio`) | Aktif (bu depo) |
+| **AssistFlow** | Ses, ajan orkestrasyonu, bellek ve araçları birleştiren ana yerel yapay zeka asistanı | Planlanan |
 | [**AssistVoxFlow**][assistvoxflow] | Çekirdek C99/C++17 yerel ses çalışma zamanı (STT, TTS, VAD, AEC3, GTCRN), Python ve Node.js SDK'ları | Aktif |
 | **AssistAgentFlow** | Yerel öncelikli yapay zeka ajan çalışma zamanı (araç çağırma, MCP entegrasyonu, RAG/bellek ve çok adımlı orkestrasyon) | Planlanan |
 | **AssistCore** | Yerel LLM, ses ve ajan iş yüklerini besleyen ortak çoklu motor çekirdeği | Planlanan |

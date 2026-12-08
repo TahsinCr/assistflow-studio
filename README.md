@@ -44,6 +44,7 @@ Structured as an independent workspace under the **AssistFlow** umbrella so upco
 | Component | Role | Status |
 | --- | --- | --- |
 | [**AssistFlowStudio**][repository] | Local Web UI, HTTP/WS worker bridge, duplex voice/agent lab & hardware benchmark suite (`assistflow-studio`) | Active (this repo) |
+| **AssistFlow** | Main local-first AI assistant uniting voice, agent orchestration, memory, and tools | Planned |
 | [**AssistVoxFlow**][assistvoxflow] | Core C99/C++17 local voice runtime (STT, TTS, VAD, AEC3, GTCRN) with Python & Node.js SDKs | Active |
 | **AssistAgentFlow** | Local-first AI agent runtime for tool calling, MCP integration, RAG/memory, and multi-step orchestration | Planned |
 | **AssistCore** | Shared low-level multi-engine runtime core powering local LLM, voice, and agent workloads | Planned |
