@@ -31,7 +31,7 @@ Tam AssistFlow donanım/model benchmark paketini ([`benchmarks/run_benchmark.py`
 
 ### 3 İşletim Sisteminde Klonla ve Çalıştır (Linux · macOS · Windows)
 
-Ortak Node.js başlatıcısı ([`scripts/studio.mjs`](scripts/studio.mjs)) ve platforma özel sarmalayıcılar (`./studio.sh`, `studio.ps1`, `studio.cmd`) sayesinde yan yana klonlanmış `../assistvoxflow` / `../local-voice-runtime` dizinlerini, işletim sistemine özgü yerel kütüphaneleri (`.so`, `.dylib`, `.dll`), Node-API eklentilerini ve Python `.venv` yollarını otomatik algılar.
+Ortak Node.js başlatıcısı ([`scripts/studio.mjs`](scripts/studio.mjs)) ve platforma özel sarmalayıcılar (`./studio.sh`, `studio.ps1`, `studio.cmd`) sayesinde yan yana klonlanmış `../assistvoxflow` dizinini, işletim sistemine özgü yerel kütüphaneleri (`.so`, `.dylib`, `.dll`), Node-API eklentilerini ve Python `.venv` yollarını otomatik algılar.
 
 ### Modüler AssistFlow Ekosistemi İçin Tasarlandı
 
@@ -56,7 +56,7 @@ Ortak Node.js başlatıcısı ([`scripts/studio.mjs`](scripts/studio.mjs)) ve pl
 **Gereksinimler:**
 - **Node.js `20.19+` veya `22.12+`** (ve `npm`)
 - `numpy` içeren **Python `3.10+`** (yalnızca benchmark çalıştırmak için gerekir)
-- Aynı üst klasörde klonlanmış [**AssistVoxFlow**][assistvoxflow] (`../assistvoxflow` veya `../local-voice-runtime`) ya da sistemde kurulu `assistvoxflow` Node.js/Python paketi
+- Aynı üst klasörde klonlanmış [**AssistVoxFlow**][assistvoxflow] (`../assistvoxflow`) ya da sistemde kurulu `assistvoxflow` Node.js/Python paketi
 
 ### 1. Depoyu klonlayın
 
@@ -104,11 +104,11 @@ npm run studio
 
 ## Yapılandırma
 
-Studio varsayılan olarak yan dizindeki `../assistvoxflow` (veya `../local-voice-runtime`) deposunu otomatik bulur. Ortam değişkenleriyle tüm yollar özelleştirilebilir:
+Studio varsayılan olarak yan dizindeki `../assistvoxflow` deposunu otomatik bulur. Ortam değişkenleriyle tüm yollar özelleştirilebilir:
 
 | Değişken | Açıklama | Varsayılan |
 | --- | --- | --- |
-| `ASSISTVOXFLOW_ROOT` | Yerel `AssistVoxFlow` deposunun yolu | Otomatik (`../assistvoxflow` veya `../local-voice-runtime`) |
+| `ASSISTVOXFLOW_ROOT` | Yerel `AssistVoxFlow` deposunun yolu | Otomatik (`../assistvoxflow`) |
 | `ASSISTVOXFLOW_NODE_ADDON` | `assistvoxflow_node.node` dosyasının yolu | `$ASSISTVOXFLOW_ROOT/build` içinden otomatik algılanır |
 | `ASSISTVOXFLOW_LIB` | Yerel paylaşımlı kütüphane yolu (`.so` / `.dylib` / `.dll`) | `$ASSISTVOXFLOW_ROOT/build` içinden otomatik algılanır |
 | `ASSISTFLOW_MODELS_DIR` | İndirilmiş GGUF/GGML ses modellerinin klasörü | `$ASSISTVOXFLOW_ROOT/data/models` |
