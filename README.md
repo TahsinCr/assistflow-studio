@@ -2,6 +2,7 @@
 [![Node.js 20.19+ | 22.12+][node-shield]][node-url]
 [![Platforms][platform-shield]][repository]
 [![GPL-3.0-only][license-shield]][license]
+[![Sponsor][sponsor-shield]][sponsor-url]
 
 **English** | [Türkçe][readme-tr]
 
@@ -167,6 +168,8 @@ Licensed under the **GNU General Public License v3.0 only (`GPL-3.0-only`)** —
 [node-url]: https://nodejs.org/
 [platform-shield]: https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows-blue
 [license-shield]: https://img.shields.io/badge/license-GPL--3.0--only-blue.svg
+[sponsor-shield]: https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white
+[sponsor-url]: https://github.com/sponsors/TahsinCr
 [repository]: https://github.com/TahsinCr/assistflow-studio
 [readme-tr]: README-TR.md
 [changelog]: CHANGELOG.md
