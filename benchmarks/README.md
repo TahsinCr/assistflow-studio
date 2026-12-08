@@ -5,7 +5,7 @@ Dedicated, configurable performance benchmarking (`benchmarks/run_benchmark.py`)
 ## Quick Start
 
 ```bash
-# 1. Ensure AssistVoxFlow runtime is built & models are available (sibling ../assistvoxflow or ASSISTVOXFLOW_ROOT)
+# 1. Ensure AssistVoxFlow (https://github.com/TahsinCr/assistvoxflow) runtime is built & models are available (parent checkout or ASSISTVOXFLOW_ROOT)
 # 2. Run default full benchmark (all local models, 1 warmup, 3 measured runs)
 python3 benchmarks/run_benchmark.py
 

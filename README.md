@@ -31,7 +31,7 @@ Includes the full AssistFlow hardware/model benchmark suite ([`benchmarks/run_be
 
 ### Cross-Platform Clone & Run (Linux · macOS · Windows)
 
-Unified Node.js launcher ([`scripts/studio.mjs`](scripts/studio.mjs)) paired with native entry wrappers (`./studio.sh`, `studio.ps1`, `studio.cmd`) that automatically detect a sibling `../assistvoxflow` checkout, OS-specific native shared libraries (`.so`, `.dylib`, `.dll`), Node-API addons, and Python `.venv` paths.
+Unified Node.js launcher ([`scripts/studio.mjs`](scripts/studio.mjs)) paired with native entry wrappers (`./studio.sh`, `studio.ps1`, `studio.cmd`) that automatically detect a local [**AssistVoxFlow**][assistvoxflow] checkout, OS-specific native shared libraries (`.so`, `.dylib`, `.dll`), Node-API addons, and Python `.venv` paths.
 
 ### Built for the Modular AssistFlow Ecosystem
 
@@ -56,7 +56,7 @@ Structured as an independent workspace under the **AssistFlow** umbrella so upco
 **Prerequisites:**
 - **Node.js `20.19+` or `22.12+`** (and `npm`)
 - **Python `3.10+`** with `numpy` (only needed to run CLI/UI benchmarks)
-- [**AssistVoxFlow**][assistvoxflow] cloned alongside this repo as `../assistvoxflow`, or installed as the `assistvoxflow` Node.js/Python package
+- [**AssistVoxFlow**](https://github.com/TahsinCr/assistvoxflow) cloned locally alongside this repository, or installed as the `assistvoxflow` Node.js/Python package
 
 ### 1. Clone the repository
 
@@ -104,11 +104,11 @@ Custom bind address and port:
 
 ## Configuration
 
-Studio auto-detects a sibling `../assistvoxflow` checkout by default. Override any path via environment variables:
+Studio auto-detects a local [**AssistVoxFlow**](https://github.com/TahsinCr/assistvoxflow) checkout in the parent directory by default. Override any path via environment variables:
 
 | Variable | Description | Default |
 | --- | --- | --- |
-| `ASSISTVOXFLOW_ROOT` | Path to a local `AssistVoxFlow` checkout | Auto-detected (`../assistvoxflow`) |
+| `ASSISTVOXFLOW_ROOT` | Path to a local [**AssistVoxFlow**](https://github.com/TahsinCr/assistvoxflow) checkout | Auto-detected from parent directory |
 | `ASSISTVOXFLOW_NODE_ADDON` | Explicit path to `assistvoxflow_node.node` | Auto-detected under `$ASSISTVOXFLOW_ROOT/build` |
 | `ASSISTVOXFLOW_LIB` | Explicit path to native shared library (`.so` / `.dylib` / `.dll`) | Auto-detected under `$ASSISTVOXFLOW_ROOT/build` |
 | `ASSISTFLOW_MODELS_DIR` | Directory containing downloaded GGUF/GGML voice models | `$ASSISTVOXFLOW_ROOT/data/models` |
